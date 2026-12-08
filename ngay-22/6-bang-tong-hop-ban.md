@@ -1,9 +1,9 @@
 # 6 · Bảng tổng hợp ngắn của cả bàn
 
-> Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
+> Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình. *(Ghi chú: Bản này được lập theo chế độ tự làm một mình từ bài cá nhân theo quy định của RUBRIC; nếu bạn có thảo luận theo bàn trên lớp, hãy điền số bàn, thêm thành viên và thêm dòng cho các ngành khác trong bàn.)*
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: Làm một mình (tự tổng hợp từ bài cá nhân)
+- Thành viên và ngành: Nguyễn Mạnh Quyền — Mobility / autonomous driving (làm một mình)
 
 ## A · Tổng hợp theo ngành
 
@@ -11,15 +11,13 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Mobility / autonomous driving (Nguyễn Mạnh Quyền) | Cao — AI trực tiếp điều khiển hành vi vật lý thời gian thực, ảnh hưởng tới tính mạng và an toàn công cộng của người không dùng dịch vụ; giao thông vận tải thuộc danh mục rủi ro cao theo QĐ 33/2026 | Injury / loss of life (tổn hại thể chất nghiêm trọng hoặc tử vong) · Public safety risk (rủi ro an toàn công cộng) · Financial loss và Misinformation trong báo cáo sự cố | **Safety system** (có căn cứ ở cả hai case: lỗi Collision Detection Subsystem không dừng hẳn sau va chạm ở Cruise; tắt phanh khẩn cấp tự động AEB và chặn hành động 1 giây ở Uber ATG) · **Giao diện (UX)** (có căn cứ ở Uber ATG: thiếu cảnh báo kịp thời và chống *automation complacency*) · **Model** (giả thuyết ở tầng kiến trúc nội bộ của cả hai case do không công bố chi tiết thuật toán nhận thức/phân loại) | Cao — bắt buộc kết hợp thẩm định trước triển khai bởi kỹ sư an toàn độc lập và cơ quan quản lý, guardrail kỹ thuật độc lập (không tắt phanh khẩn cấp, mặc định dừng hẳn sau va chạm), giám sát chủ động người vận hành để tránh *automation complacency*, và rà soát đầy đủ dữ liệu gốc sau sự cố trước khi mở lại vận hành |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Trong phạm vi tự tổng hợp 1 ngành, **Mobility / autonomous driving** ở mức **high stakes rất cao** vì sai sót của hệ thống điều khiển vật lý thời gian thực có thể lập tức gây thương tích nặng hoặc tử vong cho người không sử dụng sản phẩm (người đi bộ ngoài đường không có cách biết hay phản đối trước va chạm). *(Chưa có dữ liệu các ngành khác trong bàn để so sánh chéo.)* | Cruise robotaxi kéo lê người đi bộ tại San Francisco 2023 (Nguyễn Mạnh Quyền — Mobility / autonomous driving) · Uber ATG đâm tử vong người đi bộ tại Tempe 2018 (Nguyễn Mạnh Quyền — Mobility / autonomous driving) |
+| Harm nào hay lặp lại? | **Injury / loss of life** (tổn hại thể chất nghiêm trọng hoặc tử vong) và **rủi ro an toàn công cộng** đối với người không dùng sản phẩm (người đi bộ, người tham gia giao thông xung quanh) lặp lại xuyên suốt cả hai sự cố độc lập. Bên cạnh tổn hại thể chất, sự cố còn kéo theo tổn hại niềm tin công chúng, đình chỉ giấy phép và chế tài pháp lý đối với tổ chức vận hành. | Cruise robotaxi kéo lê người đi bộ tại San Francisco 2023 (Nguyễn Mạnh Quyền — Mobility / autonomous driving) · Uber ATG đâm tử vong người đi bộ tại Tempe 2018 (Nguyễn Mạnh Quyền — Mobility / autonomous driving) |
+| Layer nào hay bắt đầu lỗi? | **Safety system** là lớp có căn cứ lặp lại rõ nhất (cả hai sự cố đều có lỗi ở cơ chế an toàn: phần mềm phát hiện va chạm cho phép tấp lề sau khi đâm người ở Cruise; vô hiệu hóa phanh khẩn cấp tự động AEB và đặt cơ chế chặn hành động 1 giây ở Uber ATG). **Giao diện (UX)** có căn cứ ở vụ Uber ATG (thiếu cảnh báo kịp thời để kéo sự chú ý của người giám sát). Lớp **Model** (nhận diện/phân loại sai vật thể) mới dừng ở mức **giả thuyết** về nguyên nhân kiến trúc nội bộ vì cả hai tổ chức đều không công bố mã nguồn hay dữ liệu huấn luyện. | Cruise robotaxi kéo lê người đi bộ tại San Francisco 2023 (Nguyễn Mạnh Quyền — Mobility / autonomous driving) · Uber ATG đâm tử vong người đi bộ tại Tempe 2018 (Nguyễn Mạnh Quyền — Mobility / autonomous driving) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | **Mobility / autonomous driving** bắt buộc cần **guardrail kỹ thuật độc lập kết hợp human review có thẩm quyền thực chất**, chứ không chỉ đặt một người giám sát hình thức. Vì sai sót một lần trong tích tắc có thể gây hậu quả không thể sửa lại (tử vong hoặc chấn thương nặng) và con người không thể phản ứng kịp trong khoảng 1 giây khi bị *automation complacency*, hệ thống phải giữ lớp bảo vệ kỹ thuật độc lập (phanh khẩn cấp tự động, dừng tuyệt đối sau va chạm) song song với thẩm định bắt buộc trước triển khai và giám sát báo cáo trung thực sau sự cố. | Cruise robotaxi kéo lê người đi bộ tại San Francisco 2023 (Nguyễn Mạnh Quyền — Mobility / autonomous driving) · Uber ATG đâm tử vong người đi bộ tại Tempe 2018 (Nguyễn Mạnh Quyền — Mobility / autonomous driving) |
